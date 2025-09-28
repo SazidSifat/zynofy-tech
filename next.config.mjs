@@ -1,4 +1,8 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const nextConfig = {
+    images: {
+        domains: ['i.ibb.co', "i.ibb.co.com"], // add your image domain here
+    },
+};
 
 export default nextConfig;
