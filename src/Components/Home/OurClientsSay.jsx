@@ -2,7 +2,7 @@
 
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination } from "swiper/modules";
+import { Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -10,36 +10,31 @@ import { motion } from "framer-motion";
 
 const testimonials = [
   {
-    name: "John Doe",
-    role: "CEO, Acme Corp",
+    name: "Rakib Hasan",
+    role: "Founder, ShopEasy BD",
     message:
-      "Zynofy Tech transformed our digital presence. Their team is professional, responsive, and innovative.",
+      "Zynofy Tech helped us build a fast and modern eCommerce website. Our online sales increased by 40% within two months — truly impressive work!",
   },
   {
-    name: "Jane Smith",
-    role: "Marketing Head, XYZ Ltd",
+    name: "Nusrat Jahan",
+    role: "Marketing Manager, GreenLeaf Organics",
     message:
-      "Amazing experience! The solutions delivered by Zynofy Tech helped us grow our online engagement exponentially.",
+      "The Zynofy Tech team understood our brand perfectly. Their creative approach and attention to detail made our digital campaigns stand out beautifully.",
   },
   {
-    name: "Michael Brown",
-    role: "Product Manager, TechSolutions",
+    name: "Farhana Islam",
+    role: "Co-Founder, EduSmart BD",
     message:
-      "The team provided outstanding support and delivered a top-quality product. Highly recommended!",
+      "Zynofy Tech developed our e-learning platform flawlessly. The performance and UI/UX are top-notch, and our students love using it.",
   },
   {
-    name: "Alice Johnson",
-    role: "CTO, InnovateX",
+    name: "Tanvir Rahman",
+    role: "Owner, Cafe24 Rajshahi",
     message:
-      "Excellent collaboration and results. Zynofy Tech exceeded our expectations in every way.",
-  },
-  {
-    name: "Robert Lee",
-    role: "Founder, StartUp Hub",
-    message:
-      "Professional, reliable, and creative. The solutions are tailored perfectly to our business needs.",
+      "From design to deployment, everything was smooth. The Zynofy Tech team is reliable and professional — we now have a beautiful website that attracts new customers daily.",
   },
 ];
+
 
 export default function OurClientsSay() {
   return (
@@ -66,11 +61,12 @@ export default function OurClientsSay() {
 
         {/* Slider */}
         <Swiper
-          modules={[Navigation, Pagination]}
+          modules={[Autoplay]}
           spaceBetween={30}
           slidesPerView={3}
           loop={true}
           navigation
+          autoplay={3000}
           pagination={{ clickable: true }}
           breakpoints={{
             320: { slidesPerView: 1, spaceBetween: 20 },
@@ -81,13 +77,13 @@ export default function OurClientsSay() {
           {testimonials.map((testimonial, index) => (
             <SwiperSlide key={index}>
               <motion.div
-                className="bg-white p-8 rounded-2xl shadow-lg flex flex-col items-center max-w-md mx-auto"
+                className="bg-white p-8 rounded-2xl  flex flex-col items-center max-w-md mx-auto"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
               >
-                <p className="text-secondary mb-6">{testimonial.message}</p>
+                <p className="text-secondary mb-6 h-[80px]">{testimonial.message}</p>
                 <h3 className="text-xl font-semibold text-primary">
                   {testimonial.name}
                 </h3>

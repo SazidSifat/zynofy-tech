@@ -56,10 +56,10 @@ export default function ConsultPage() {
                     </p>
                     <div className="space-y-3">
                         <p>
-                            <strong>Email:</strong> info@zynofytech.com
+                            <strong>Email:</strong> zynofytech@gmail.com
                         </p>
                         <p>
-                            <strong>Phone:</strong> +880 1234 567 890
+                            <strong>Phone:</strong> +880 1306 561 699
                         </p>
                         <p>
                             <strong>Address:</strong> Rajshahi, Bangladesh

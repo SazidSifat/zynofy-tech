@@ -74,7 +74,7 @@ export default function Contact() {
                         </div>
                         <div>
                             <p className="font-medium">Phone</p>
-                            <p>+880 1234 567 890</p>
+                            <p>+880 1306 561 699</p>
                         </div>
                     </div>
                 </div>

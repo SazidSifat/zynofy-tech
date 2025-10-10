@@ -2,6 +2,15 @@
 
 import React from "react";
 import { Facebook, Instagram, MessageCircle } from "lucide-react"; // WhatsApp icon = MessageCircle
+import Link from "next/link";
+
+const navLinks = [
+    { href: "/", label: "Home" },
+    { href: "/about", label: "About" },
+    { href: "/service", label: "Service" },
+    { href: "/contact", label: "Contact" },
+    { href: "/blog", label: "Blog" },
+];
 
 export default function Footer() {
     return (
@@ -23,31 +32,14 @@ export default function Footer() {
                     {/* Quick Links */}
                     <div className="flex-1">
                         <h4 className="text-xl font-semibold mb-3">Quick Links</h4>
-                        <ul className="space-y-2">
-                            <li>
-                                <a
-                                    href="#about"
-                                    className="transition-colors hover:text-accent-foreground"
-                                >
-                                    About
-                                </a>
-                            </li>
-                            <li>
-                                <a
-                                    href="#services"
-                                    className="transition-colors hover:text-accent-foreground"
-                                >
-                                    Services
-                                </a>
-                            </li>
-                            <li>
-                                <a
-                                    href="#contact"
-                                    className="transition-colors hover:text-accent-foreground"
-                                >
-                                    Contact
-                                </a>
-                            </li>
+                        <ul className="flex flex-col items-start gap-1">
+                            {navLinks.map((link) => (
+                                <li key={link.href} className="w-full">
+                                    <Link href={link.href}>
+                                        {link.label}
+                                    </Link>
+                                </li>
+                            ))}
                         </ul>
                     </div>
 
@@ -60,7 +52,7 @@ export default function Footer() {
                                 Email: zynofytech@gmail.com
                             </li>
                             <li className="text-primary-foreground">
-                                Phone: +880 1234 567 890
+                                Phone: +880 1306 561 699
                             </li>
                         </ul>
                     </div>
@@ -95,7 +87,7 @@ export default function Footer() {
                             <Instagram size={22} />
                         </a>
                         <a
-                            href="https://wa.me/8801234567890"
+                            href="https://wa.me/8801306561699"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="transition-colors hover:text-accent-foreground"
@@ -106,6 +98,6 @@ export default function Footer() {
                     </div>
                 </div>
             </div>
-        </footer>
+        </footer >
     );
 }

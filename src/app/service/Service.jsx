@@ -4,6 +4,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Button } from "../../Components/ui/button";
 import { services } from "../../data/service"
+import Link from "next/link";
 
 export default function ServicesPage() {
     return (
@@ -82,12 +83,13 @@ export default function ServicesPage() {
                     Consult with our team to discuss custom solutions tailored to your
                     business needs.
                 </p>
-                <Button
-                    size="lg"
-                    className="bg-white text-primary hover:bg-gray-100 font-semibold"
-                >
-                    Consult with Team
-                </Button>
+                <Link href='/contactteam'>
+                    <Button
+                        size="lg"
+                        className="bg-white text-primary hover:bg-gray-100 font-semibold"
+                    >
+                        Consult with Team
+                    </Button></Link>
             </section>
         </main>
     );

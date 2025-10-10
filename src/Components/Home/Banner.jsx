@@ -5,6 +5,7 @@ import animation from "../../assets/Welcome.json";
 import Lottie from "lottie-react";
 import { Button } from "../ui/button";
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 const Banner = () => {
     return (
@@ -35,12 +36,13 @@ const Banner = () => {
                     development and innovative digital solutions.
                 </p>
 
-                <Button
-                    variant="outline"
-                    className="border-accent text-accent hover:bg-accent hover:text-white transition-colors duration-300"
-                >
-                    Contact With Team
-                </Button>
+                <Link href='/contactteam'>
+                    <Button
+                        variant="outline"
+                        className="border-accent text-accent hover:bg-accent hover:text-white transition-colors duration-300"
+                    >
+                        Consult With Team
+                    </Button></Link>
             </motion.div>
 
             {/* Lottie Animation */}

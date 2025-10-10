@@ -19,6 +19,7 @@ const Navbar = () => {
     const navLinks = [
         { href: "/", label: "Home" },
         { href: "/about", label: "About" },
+        { href: "/projects", label: "Projects" },
         { href: "/service", label: "Service" },
         { href: "/contact", label: "Contact" },
         { href: "/blog", label: "Blog" },
@@ -81,8 +82,8 @@ const Navbar = () => {
                             </li>
                         ))}
                         <li className="w-full">
-                            <Link href="/contact" onClick={() => setIsOpen(false)}>
-                                <Button className="w-full">Contact With Team</Button>
+                            <Link href="/contactteam" onClick={() => setIsOpen(false)}>
+                                <Button className="w-full">Consult With Team</Button>
                             </Link>
                         </li>
                     </ul>
